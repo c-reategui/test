@@ -12,3 +12,7 @@ Sandbox repo for trying out GitHub's auto-merge.
 
 With those in place, a PR can be queued with `gh pr merge --auto --squash`
 and GitHub merges it on its own as soon as `ci` goes green.
+
+## Change under test
+
+This line was added by the auto-merge trial PR.
