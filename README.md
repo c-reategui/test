@@ -16,3 +16,5 @@ and GitHub merges it on its own as soon as `ci` goes green.
 ## Change under test
 
 This line was added by the auto-merge trial PR.
+
+PR A: this branch will fall behind main.
